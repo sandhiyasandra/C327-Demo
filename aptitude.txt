@@ -1,0 +1,111 @@
+1 If the ratio of boys to girls in a class is 3:2 and there are 30 boys, how many girls are there?
+
+given:
+
+boys:girls=3:2
+
+boys=3x
+girls=2x
+
+3x=30
+x=30/3
+x=10
+
+2x=2*10=20
+
+20 girls
+
+2 The ratio of apples to oranges in a basket is 4:3. If there are 28 apples, how many oranges are there?
+
+ans=21
+
+3 :A can complete a work in 12 days. B can do the same work in 8 days. How long will they take to complete the work together?
+
+a=1/12
+b=1/8
+
+a+b=1/12+1/8
+
+4 A can finish a task in 10 days, B can do it in 15 days. How many days will they take if they work together?
+
+ans=6
+
+5 A car travels 180 km in 3 hours. What is its speed?
+
+6 A train 150 meters long is running at a speed of 45 km/h. In how much time will it cross a person standing on the platform?
+
+45km/h
+45*(1000)
+---------= 12.5 m/s
+3600
+
+s=d/t
+
+t=d/s=150/12.5=12s
+
+7 : A shopkeeper bought a watch for ₹400 and sold it for ₹500. What is his profit percentage?
+
+
+profit=sp-cp/cp *100
+      =(100/400)*100
+       =100/4
+       =25%
+
+8. A shopkeeper buys a phone for ₹8000 and sells it for ₹7200. What is his loss percentage?
+
+ans=10%
+
+9. 3, 6, 11, 18, 27,...
+
+ans 38
+
+10. 121, 144, 169, 196, 
+
+ans 225
+
+11. 4, 9, 19, 39, 79, 
+
+12. The ratio of the ages of a father and son is 4:1. After 5 years, the ratio becomes 3:1. What are their current ages?
+
+current age:
+father=4x
+son=x
+
+after 5 year
+father=4x+5=3
+son=x+5=1
+
+13 A father is 40 years old and his son is 10 years old. In how many years will the father be twice as old as his son?
+
+40+x=2(10+x)
+40+x=20+2x
+2x-x=40-20
+x=20
+
+son 10+x=10+20=30
+dad 40+x=40+20=60
+
+hema
+praveen
+ramchandran
+sham
+vasanth
+kalai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
